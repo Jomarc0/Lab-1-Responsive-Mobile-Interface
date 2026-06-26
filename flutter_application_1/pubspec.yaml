@@ -1,0 +1,46 @@
+name: premier_transit
+description: Premier Transport RFID Smart Fare System – Flutter UI layer.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.16.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── Core UI ─────────────────────────────────────────────────────────────
+  # No heavy third-party UI packages; all screens use standard Flutter widgets.
+
+  # ── QR Code rendering ────────────────────────────────────────────────────
+  # Uncomment once you wire the real QR payloads from the API:
+  # qr_flutter: ^4.1.0
+
+  # ── Auth / secure storage ────────────────────────────────────────────────
+  # flutter_secure_storage: ^9.2.2
+  # local_auth: ^2.3.0
+
+
+  # ── File sharing (CSV download) ──────────────────────────────────────────
+  # share_plus: ^9.0.0
+  # path_provider: ^2.1.3
+
+  # ── Deep linking / in-app browser (GCash / Maya checkout) ───────────────
+  # url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/premier_logo.png
+  # assets:
+  #   - assets/image/logo.png
+  #   - assets/image/gcash.png
+  #   - assets/image/maya.png
+
